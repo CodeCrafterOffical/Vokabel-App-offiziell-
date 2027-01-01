@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909"><title>Vocabulary – Vokabeltrainer</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<main class="app-shell">
+<header class="topbar"><div><div class="brand">VOCABULARY</div><div class="eyebrow">DEIN PERSÖNLICHER VOKABELTRAINER</div></div><span class="status"><i></i> Bereit</span></header>
+<section class="language-panel"><div class="section-label">VOKABELTABELLE AUSWÄHLEN</div>
+<div class="language-switch"><button type="button" class="selected" data-language="en">🇬🇧 Englisch</button><button type="button" data-language="es">🇪🇸 Spanisch</button></div>
+<p>Englisch und Spanisch haben getrennte Vokabellisten.</p></section>
+<section class="stats"><div class="stat"><span>VOKABELN IN DIESER TABELLE</span><strong id="word-count">0</strong></div><div class="stat"><span>AKTIVE TABELLE</span><strong id="language-name">Englisch</strong></div></section>
+<section id="table-view"><div class="list-heading"><h1 id="table-title">Englisch – Deutsch</h1><button class="primary" id="add-button" type="button">＋ Hinzufügen</button></div>
+<label class="search">⌕ <input id="search" type="search" placeholder="Vokabel suchen..."></label>
+<section class="table-wrap"><div class="table-head"><span id="foreign-heading">ENGLISCH</span><span>DEUTSCH</span><span class="actions-head">AKTIONEN</span></div><div id="word-list"></div></section>
+<button class="primary full" id="start-all" type="button">🎓 Abfrage starten</button></section>
+<section id="quiz-view" class="quiz hidden"><div class="quiz-heading"><h1>Vokabelabfrage</h1><span id="quiz-counter"></span></div><div class="progress"><div id="progress-fill"></div></div>
+<button class="flashcard" id="flashcard" type="button"><span class="section-label">DEUTSCHES WORT</span><strong id="quiz-german"></strong><span id="quiz-answer-area" class="answer-area hidden"><span class="card-divider"></span><span class="section-label" id="answer-language">ENGLISCH</span><strong id="quiz-foreign"></strong></span><span class="hint" id="quiz-hint">Tippe auf die Karte, um die Übersetzung zu sehen.</span><span class="reveal-button" id="reveal-label">◉ Lösung anzeigen</span></button>
+<div class="quiz-actions"><button class="secondary" id="cancel-quiz" type="button">Abbrechen</button><button class="primary" id="next-card" type="button" disabled>Weiter →</button></div></section>
+<footer>◐ MINIMALISTISCH · DARK MODE · VOCABULARY</footer>
+</main>
+<div class="modal-backdrop hidden" id="modal-backdrop"><form class="modal" id="word-form"><div class="modal-title"><h2 id="modal-heading">Neue Vokabel</h2><button type="button" class="icon-btn" id="close-modal" aria-label="Schließen">×</button></div>
+<label id="foreign-label">Englisches Wort<input id="foreign-input" autocomplete="off" placeholder="z. B. apple" required></label>
+<label>Deutsches Wort<input id="german-input" autocomplete="off" placeholder="z. B. Apfel" required></label>
+<p class="modal-hint" id="modal-hint">Du fügst eine Vokabel zur englischen Tabelle hinzu.</p>
+<div class="modal-actions"><button type="button" class="secondary" id="cancel-modal">Abbrechen</button><button type="submit" class="primary">Speichern</button></div></form></div>
+</body></html>
